@@ -51,6 +51,6 @@ In addition to the project-specific work, I have also made significant contribut
 - 
 
 ## Acknowledgments 🙏
-We extend our gratitude to the Sugarizer community for their support, guidance, and contributions throughout the project.
+I extend my gratitude to the Sugarizer community for their support, guidance, and contributions throughout the project.
 
 ---
