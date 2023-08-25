@@ -42,15 +42,22 @@ The new Word Puzzle template in the Exerciser activity allows teachers to quickl
 
 
 ## Beyond the Project 🚀
-In addition to the project-specific work, I have also made significant contributions to the Sugarizer community outside of my project:
-- bla
-- bla
+I have also made contributions to the Sugarizer community outside of my project:
+- [Assisted in completing the pending Vue3 migration](https://github.com/llaske/sugarizer/pull/1381)
+- [Chat activity v2.0 in Vue]()
+- [Enable Import/Read file from device File system on mobile devices](https://github.com/llaske/sugarizer/pull/1369)
+
+And more PR :sweat_smile:
+- [Fix tutorial launch](https://github.com/llaske/sugarizer/pull/1389)
+- [Remove unnecessary code from l10n.js](https://github.com/llaske/sugarizer/pull/1393)
+- [remove subscribeLanguageChange from SugarL10n.js](https://github.com/llaske/sugarizer/pull/1396)
+
 
 ## Personal journey & Learning 🌈
-- More bla 
-- 
+My Google Summer of Code 2023 journey with Sugar Labs 🌟 has been an incredible adventure! 🚀 I've learned a lot about open-source and community collaboration 👥🌐. Coding challenges have been like puzzles that I've enjoyed solving 🧩, learning along the way. I'm super excited to keep contributing and keep the open-source love alive! 💙
+
 
 ## Acknowledgments 🙏
-I extend my gratitude to the Sugarizer community for their support, guidance, and contributions throughout the project.
+Huge shoutout to the incredible SugarLabs community and Sugarizer project! Massive thanks 🙌 to my mentor, Lionel Laské 🌟, for being a guiding light. Grateful to Google Summer of Code (GSoC) 🎓 for providing this incredible opportunity. Excited to keep contributing and learning 🚀.
 
 ---
