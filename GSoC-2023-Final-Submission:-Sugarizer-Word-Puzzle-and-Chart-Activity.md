@@ -47,7 +47,7 @@ I have also made contributions to the Sugarizer community outside of my project:
 - [Chat activity v2.0 in Vue]()
 - [Enable Import/Read file from device File system on mobile devices](https://github.com/llaske/sugarizer/pull/1369)
 
-And more PRs :sweat_smile:
+more PRs:
 - [Fix tutorial launch](https://github.com/llaske/sugarizer/pull/1389)
 - [Remove unnecessary code from l10n.js](https://github.com/llaske/sugarizer/pull/1393)
 - [remove subscribeLanguageChange from SugarL10n.js](https://github.com/llaske/sugarizer/pull/1396)
@@ -60,4 +60,3 @@ My Google Summer of Code 2023 journey with Sugar Labs 🌟 has been an incredibl
 ## Acknowledgments 🙏
 Huge shoutout to the incredible SugarLabs community and Sugarizer project! Massive thanks 🙌 to my mentor, Lionel Laské 🌟, for being a guiding light. Grateful to Google Summer of Code (GSoC) 🎓 for providing this incredible opportunity. Excited to keep contributing and learning 🚀.
 
----
