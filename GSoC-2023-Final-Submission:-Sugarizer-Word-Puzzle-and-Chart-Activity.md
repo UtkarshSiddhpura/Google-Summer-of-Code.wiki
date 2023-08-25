@@ -47,7 +47,7 @@ I have also made contributions to the Sugarizer community outside of my project:
 - [Chat activity v2.0 in Vue]()
 - [Enable Import/Read file from device File system on mobile devices](https://github.com/llaske/sugarizer/pull/1369)
 
-And more PR :sweat_smile:
+And more PRs :sweat_smile:
 - [Fix tutorial launch](https://github.com/llaske/sugarizer/pull/1389)
 - [Remove unnecessary code from l10n.js](https://github.com/llaske/sugarizer/pull/1393)
 - [remove subscribeLanguageChange from SugarL10n.js](https://github.com/llaske/sugarizer/pull/1396)
