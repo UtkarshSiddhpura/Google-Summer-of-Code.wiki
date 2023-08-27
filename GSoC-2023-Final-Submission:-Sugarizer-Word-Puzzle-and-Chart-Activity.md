@@ -24,6 +24,8 @@ The Chart activity offers various features, such as creating customized charts, 
 - [Add csv export for Stopwatch.activity](https://github.com/llaske/sugarizer/pull/1374)
 - [Update .txt export to .csv in Measure.activity](https://github.com/llaske/sugarizer/pull/1372)
 
+The **Chart activity** has been merged, and you can now play it online at [Sugarizer](https://dev.sugarizer.org/)
+
 
 ## Word Puzzle Template
 The new Word Puzzle template in the Exerciser activity allows teachers to quickly create custom word puzzles on-the-fly during lessons using any media or text format, giving learners an interactive way to practice vocabulary.
@@ -38,11 +40,26 @@ The new Word Puzzle template in the Exerciser activity allows teachers to quickl
 ![gif for word puzzle template](https://raw.githubusercontent.com/UtkarshSiddhpura/Google-Summer-of-Code/main/word-puzzle.gif)
 
 ### Pull Requests 🛠️
-[Exerciser new Word Puzzle Template 🔡](https://github.com/llaske/ExerciserReact/pull/182)
+- [Exerciser new Word Puzzle Template 🔡](https://github.com/llaske/ExerciserReact/pull/182)
+
+The **Word Puzzle template** has also been merged, and you can now try it inside Exerciser activity at [Sugarizer](https://dev.sugarizer.org/)
+
+## Challenges Faced During Project 😅
+- Making Sugar on a Stick work on my old Windows 7 w/ pentium machine (yes), which only supports 32-bit OS virtualization (using VirtualBox, VMware, etc). So i attempted this [Trisquel On A Sugar Toast](https://wiki.sugarlabs.org/go/Trisquel_On_A_Sugar_Toast), but that didn't work well with my graphics drivers ig. As a result, I had to dual boot with a compatible version for my machine, I found a version that worked on 64-bit Windows 7. I then installed the chart activity on Sugar to identify project implementation requirements for web-based Sugarizer chart activity using [Install Sugar on a Stick with UNetbootin](https://wiki.sugarlabs.org/index.php?title=Sugar_on_a_Stick/Installation_Process&mobileaction=toggle_view_desktop)
+
+- While working with the chart.js library, it compares the current configuration of a chart to the previous one to animate only updated chart values. This comparison process became a hurdle while implementing different chart types with consistency. When I update any object value in config, It fails to update that value on UI because it doesn't detect the change as I'm modifying the same object of config rather using a new object (So it can detect the object reference change ig). So i have to keep that in mind and use new object when it's required.
+
+- Coming up with a good word puzzle creation algorithm but fortunately, [Jamis Buck](https://weblog.jamisbuck.org/2015/9/26/generating-word-search-puzzles.html) had already devised a suitable algorithm for it.
+
+- I can't run Docker/Toolbox (needed to build the Sugarizer APK). I won't explain the details, Also my BIOS doesn't have anything that matches `(?i)virtual`. So, I stick to using Gitpod whenever I have to use docker. Even some of my early contributions were done using [Gitpod](https://gitpod.io/).
+
+I was also thinking about creating a CLI tool that lets you search from the terminal. It would automatically opens a tab/browser and add "windows 7" to the search when it sees something related to "installation" or "not working". But then I bought a new laptop with the stipend.
+All of this has made me realize how incompetent I am and how much potential there is for learning. 
+
 
 
 ## Beyond the Project 🚀
-I have also made contributions to the Sugarizer community outside of my project:
+I completed the project earlier than anticipated due to my early start, and this gave me the opportunity to make some more contributions to Sugarizer.
 - [Assisted in completing the pending Vue3 migration](https://github.com/llaske/sugarizer/pull/1381)
 - [Chat activity v2.0 in Vue]()
 - [Enable Import/Read file from device File system on mobile devices](https://github.com/llaske/sugarizer/pull/1369)
