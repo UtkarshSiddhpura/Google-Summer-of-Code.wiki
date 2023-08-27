@@ -47,15 +47,15 @@ The **Word Puzzle template** has also been merged, and you can now try it inside
 ## Challenges Faced During Project 😅
 - Making Sugar on a Stick work on my old Windows 7 w/ pentium machine (yes), which only supports 32-bit OS when using VirtualBox, VMware, etc. So i attempted [Trisquell-sugar supported by 32-bit..](https://archive.org/details/trisquel-sugar_9.0.1_i686) which should work inside VirtualBox, but that didn't work well because of some graphics rendering issues. As a result, I had to dual boot with a compatible version of Sugar for my machine, I found a version that worked on 64-bit Windows 7. I then installed sugar using [Install Sugar on a Stick with UNetbootin](https://wiki.sugarlabs.org/index.php?title=Sugar_on_a_Stick/Installation_Process&mobileaction=toggle_view_desktop) & then the chart activity on Sugar to identify project requirements for web-based Sugarizer chart activity.
 
-- While working with the chart.js library, it compares the current configuration of a chart to the previous one to animate only updated chart values. This comparison process became a hurdle while implementing different chart types with consistency. When I update any object value in config, It fails to update that value on UI because it doesn't detect the change as I'm modifying the same object of config rather using a new object (So it can detect the object reference change ig). So i have to keep that in mind and use new object when it's required.
+- While working with the chart.js library, it compares the current configuration of a chart to the previous one to animate only updated chart values. This comparison process became a hurdle while implementing different chart types with consistency. When I update any object value in config, It fails to update that value on UI because it doesn't detect the change as I'm modifying the same object of config rather using a new object (So it can detect the object reference change ig). So i have to keep that in mind and use new object when it's required & also not to break the animation of that updated value.
 
 - Coming up with a good word puzzle creation algorithm but fortunately, [Jamis Buck](https://weblog.jamisbuck.org/2015/9/26/generating-word-search-puzzles.html) had already devised a suitable algorithm for it.
 
 - I can't run Docker/Toolbox (needed to build the Sugarizer APK). I won't explain the details, Also my BIOS doesn't have anything that matches `(?i)virtual`. So, I stick to using Gitpod whenever I have to use docker. Even some of my early contributions were done using [Gitpod](https://gitpod.io/).
 
-I was also thinking about creating a CLI tool that lets you search from the terminal. It would automatically opens a tab/browser and add "windows 7" to the search when it sees something related to "installation" or "not working". But then I bought a new laptop with the stipend.
+I was also thinking about creating a CLI tool that lets you search from the terminal. It would automatically opens a tab/browser and add "windows 7" to the search string when it sees something related to "installation" or "not working". But then I bought a new laptop with the stipend.
 
-All of this has made me realize how incompetent I am and how much potential there is for learning. 
+All these challenges reminded me that learning is all part of the journey.
 
 
 
