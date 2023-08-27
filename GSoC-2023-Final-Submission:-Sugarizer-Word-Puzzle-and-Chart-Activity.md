@@ -27,7 +27,7 @@ The Chart activity offers various features, such as creating customized charts, 
 The **Chart activity** has been merged, and you can now play it online at [Sugarizer](https://dev.sugarizer.org/)
 
 
-## Word Puzzle Template
+## Word Puzzle Template 🔡
 The new Word Puzzle template in the Exerciser activity allows teachers to quickly create custom word puzzles on-the-fly during lessons using any media or text format, giving learners an interactive way to practice vocabulary.
 
 ### Features Implemented ✨
