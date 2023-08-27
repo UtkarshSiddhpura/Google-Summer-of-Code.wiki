@@ -54,6 +54,7 @@ The **Word Puzzle template** has also been merged, and you can now try it inside
 - I can't run Docker/Toolbox (needed to build the Sugarizer APK). I won't explain the details, Also my BIOS doesn't have anything that matches `(?i)virtual`. So, I stick to using Gitpod whenever I have to use docker. Even some of my early contributions were done using [Gitpod](https://gitpod.io/).
 
 I was also thinking about creating a CLI tool that lets you search from the terminal. It would automatically opens a tab/browser and add "windows 7" to the search when it sees something related to "installation" or "not working". But then I bought a new laptop with the stipend.
+
 All of this has made me realize how incompetent I am and how much potential there is for learning. 
 
 
