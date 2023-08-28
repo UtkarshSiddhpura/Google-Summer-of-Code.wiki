@@ -58,7 +58,7 @@ The **Word Puzzle template** has also been merged, and you can now try it inside
 ## Beyond the Project 🚀
 I completed the project earlier than anticipated due to my early start, and this gave me the opportunity to make some more contributions to Sugarizer.
 - [Assisted in completing the pending Vue3 migration](https://github.com/llaske/sugarizer/pull/1381)
-- [Chat activity v2.0 in Vue]()
+- [Chat activity v2.0 in Vue](https://github.com/llaske/sugarizer/pull/1399)
 - [Enable Import/Read file from device File system on mobile devices](https://github.com/llaske/sugarizer/pull/1369)
 
 more PRs:
