@@ -60,7 +60,7 @@ The **Word Puzzle template** has also been merged, and you can now try it inside
 
 - Coming up with a good word puzzle creation algorithm but fortunately, [Jamis Buck](https://weblog.jamisbuck.org/2015/9/26/generating-word-search-puzzles.html) had already devised a suitable algorithm for it.
 
-- I can't run Docker/Toolbox (needed to build the Sugarizer APK), due to sys requirements. So, I stick to using Gitpod whenever I have to use docker. Even some of my early contributions were done using [Gitpod](https://gitpod.io/).[UPDATE: I bought new PC 😅]
+- I can't run Docker/Toolbox (needed to build the Sugarizer APK) due to lack of sys requirements. So, I stick to using Gitpod whenever I have to use docker. Even some of my early contributions were done using [Gitpod](https://gitpod.io/).[UPDATE: I bought new PC 😅]
 
 
 
