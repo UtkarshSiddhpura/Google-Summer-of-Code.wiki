@@ -102,7 +102,7 @@ The improvements made during this project have significantly enhanced the Sugari
 |-------|-------------------------------------------|-----------|
 | 1-2   | Migration of Neighborhood View to Vue.js  | Completed |
 | 3-4   | Journal View Enhancements                 | Completed |
-| 5-6   | Cross-Platform Testing and Optimization   | Completed |
+| 5-6   | Cross-Platform Testing and Optimization   | --- |
 | 7-8   | Additional Bug Fixes and Code Refactoring | Completed |
 | 9-10  | Final Testing and Documentation           | Completed |
 
