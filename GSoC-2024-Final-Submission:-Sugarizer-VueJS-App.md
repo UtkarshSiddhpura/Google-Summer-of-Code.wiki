@@ -1,127 +1,95 @@
+# GSoC 2024 Final Report: Sugarizer VueJS App
+
 [![Gsoc](https://raw.githubusercontent.com/UtkarshSiddhpura/Google-Summer-of-Code/main/gsoc.png)](https://summerofcode.withgoogle.com/)
 [![Sugarlabs](https://raw.githubusercontent.com/UtkarshSiddhpura/Google-Summer-of-Code/main/sugarlabs.png)](https://www.sugarlabs.org/)
 
-*Name - Utkarsh Siddhpura*
+_Name - Utkarsh Siddhpura_
 
-*Email - utkarshsiddhpura09876@gmail.com*
+_Email - utkarshsiddhpura09876@gmail.com_
 
-*GitHub username - [UtkarshSiddhpura](https://github.com/UtkarshSiddhpura/)*
+_GitHub username - [UtkarshSiddhpura](https://github.com/UtkarshSiddhpura/)_
 
-*Mentor - [ Lionel Laské ](https://github.com/llaske)*
-
-# GSoC 2024 Final Report: Sugarizer VueJS App
+_Mentor - [ Lionel Laské ](https://github.com/llaske)_
 
 ## Introduction
 
-During the Google Summer of Code (GSoC) 2024, I had the privilege to work on the Sugarizer VueJS App under the guidance of Sugar Labs. My project focused on enhancing the Sugarizer ecosystem through the development and refinement of various Vue.js components. The work aimed to improve the user experience across different platforms, ensuring better compatibility and functionality, while maintaining the core principles of Sugar Labs.
+During the Google Summer of Code (GSoC) 2024, I focused on completing the full migration of the Sugarizer app from EnyoJS to the Vue.js framework. The tasks included implementing the remaining screens that were yet to be migrated, and creating a comprehensive tutorial for it, porting and testing on desktop and Android. The successful migration will elevate Sugarizer to version 2.
 
-This report provides a comprehensive overview of the tasks I completed, the features I implemented, the challenges I encountered, and the contributions I made to the Sugarizer project.
+## Neighborhood View
 
-## Project Overview
+### Features Implemented
 
-### Objectives
+- **Vue.js Migration:** Migrated the entire Neighborhood View from EnyoJS to Vue.js. Shows users and the shared activities between users.
+- **UI/UX Enhancements:**: Added Micro animations
 
-- **Vue.js Migration and Optimization:** Transition existing components to Vue.js, optimizing for performance and maintainability.
-- **Feature Enhancements:** Add and refine features in the Neighborhood View, Journal View, and other critical sections of the Sugarizer app.
-- **Cross-Platform Compatibility:** Ensure that Sugarizer runs smoothly across various devices, including mobile phones, tablets, and desktops.
-- **Bug Fixes and Code Quality Improvements:** Address existing issues, refactor code for better readability, and improve the overall stability of the platform.
+### Pull Requests 🛠️
 
-### Impact on Sugar Labs
+- [Neighborhood view & UI Enhancements #1635](https://github.com/llaske/sugarizer/pull/1635)
 
-The improvements made during this project have significantly enhanced the Sugarizer platform's usability, performance, and accessibility. These contributions have ensured a more robust and user-friendly experience for Sugarizer users, supporting Sugar Labs' mission to provide educational tools that are effective and widely accessible.
+![Neighborhood view](https://github.com/UtkarshSiddhpura/Google-Summer-of-Code/blob/main/neighborhoodv2.gif?raw=true)
 
-## Detailed Task Breakdown
+## Journal View
 
-### 1. Migration and Optimization of the Neighborhood View
+### Features Implemented
 
-**Objective:** The Neighborhood View is a central feature of Sugarizer, allowing users to connect and collaborate in real-time. The task involved migrating the Neighborhood View from its legacy codebase to Vue.js, optimizing the components for better performance, and enhancing the user interface.
+- **Vue.js Migration:** Migrated the Journal View from EnyoJS to Vue.js. Show Journal and Assignment Entries.
+- **Journal Management:** Implemented searching, sorting, filtering, selection, and toggling favorites for journal entries.
+- **Switch Between journal types Local, Remote and Shared Journal**
+- **File Upload/Export:** Support for uploading files and exporting journal entries and document entries.
+- **Responsiveness**
 
-**Key Contributions:**
+### Pull Requests 🛠️
 
-- **Migration:** Successfully transitioned the entire Neighborhood View module to Vue.js, ensuring all interactive elements were properly encapsulated within Vue components.
-- **Optimization:** Implemented lazy loading and efficient state management techniques to reduce load times and improve responsiveness.
-- **UI/UX Enhancements:** Refined the user interface for a cleaner look and more intuitive interactions, ensuring that the view is both functional and aesthetically pleasing on all device sizes.
-- **PR:** [Link to Neighborhood View PR](#)
+- [Journal view #1648](https://github.com/llaske/sugarizer/pull/1648)
 
-**Screenshots/GIFs:**
+![Journal view](https://github.com/UtkarshSiddhpura/Google-Summer-of-Code/blob/main/journalv2.gif?raw=true)
 
-- Before and After Migration
-- Optimized UI
+- Sync and Switch Journal Types feature
+![journal types](https://github.com/UtkarshSiddhpura/Google-Summer-of-Code/blob/main/journalTypesv2.gif?raw=true)
 
-### 2. Enhancement of the Journal View
+## Cross-Platform Compatibility
 
-**Objective:** The Journal View is another crucial feature that records user activities, including saved work and shared files. This task focused on adding new functionalities, optimizing existing features, and improving the overall user experience.
+### Features Implemented
 
-**Key Contributions:**
+**Platform-Specific Modules** Create modules for web, mobile, and desktop to handle platform-specific functionalities.
 
-- **New Features:** Integrated a tagging system, allowing users to categorize and search their entries more efficiently.
-- **Performance Optimization:** Refactored the data fetching logic to reduce lag, particularly in environments with large amounts of data.
-- **Responsive Design:** Ensured that the Journal View is fully responsive, adapting seamlessly to different screen sizes without compromising on functionality.
-- **PR:** [Link to Journal View PR](#)
+![Sugarizer Web/app](https://github.com/UtkarshSiddhpura/Google-Summer-of-Code/blob/main/desktopv2.gif?raw=true)
 
-**Screenshots/GIFs:**
+### Pull Requests 🛠️
 
-- Tagging System in Action
-- Performance Benchmarks
+- [Fix homescreen icons #1636](https://github.com/llaske/sugarizer/pull/1636)
+- [Optimize coloring of homescreen icons #1628](https://github.com/llaske/sugarizer/pull/1628)
+- [Use i18next-vue in sandbox app #1637](https://github.com/llaske/sugarizer/pull/1637)
 
-### 3. Ensuring Cross-Platform Compatibility
+## Additional Features and Bug Fixes
 
-**Objective:** Sugarizer is designed to run on various platforms, including mobile, tablet, and desktop. This task involved testing and refining the application to ensure consistent performance and usability across all supported platforms.
+### Features Implemented
 
-**Key Contributions:**
+- **Bug Fixes:** Resolved critical and non-critical bugs, enhancing platform stability.
+- **Code Refactoring:** Improved code readability and maintainability through refactoring.
+- **Prompt Component:** Added a prompt to warn users about display issues when logging off.
 
-- **Responsive Layouts:** Created adaptive layouts that adjust based on the screen size and device type, ensuring that all features are accessible and user-friendly on any platform.
-- **Mobile-Specific Enhancements:** Implemented touch-friendly controls and optimized performance for mobile devices, particularly in resource-constrained environments.
-- **Cross-Browser Testing:** Conducted extensive testing across different browsers and devices to identify and fix compatibility issues, ensuring a uniform experience for all users.
-- **PR:** [Link to Cross-Platform PR](#)
+### Pull Requests 🛠️
 
-**Screenshots/GIFs:**
+- [Fix previous button not working on the select server login screen #1647](https://github.com/llaske/sugarizer/pull/1647)
+- [Fix selectbox tests #1645](https://github.com/llaske/sugarizer/pull/1645)
+- [Icon component bugs #1644](https://github.com/llaske/sugarizer/pull/1644)
+- [Fix i18next not exporting language #1641](https://github.com/llaske/sugarizer/pull/1641)
+- [Fix password text not localized #1640](https://github.com/llaske/sugarizer/pull/1640)
+- [Optimize show popup method #1633](https://github.com/llaske/sugarizer/pull/1633)
+- [Loading animation while getting response from server #1632](https://github.com/llaske/sugarizer/pull/1632)
+- [Add Prompt component to show Display warning on logging off #1627](https://github.com/llaske/sugarizer/pull/1627)
+- [Update and audit dependencies for Node v18 and above compatibility #1626](https://github.com/llaske/sugarizer/pull/1626)
+- [Add reinit feature in Sugarizer v2 #1651](https://github.com/llaske/sugarizer/pull/1651)
 
-- Mobile vs Desktop Layouts
-- Touch Interaction Demonstration
+## Challenges Faced During Project
 
-### 4. Additional Contributions and Bug Fixes
+1. **Performance Optimization:** Balancing performance across devices with varying resources was a challenge. Implemented lazy loading and optimized functions to minimize unnecessary processing.
 
-**Objective:** In addition to the major tasks, I also contributed to various smaller features, bug fixes, and code quality improvements throughout the project.
+2. **Cross-Platform Consistency:** Ensuring consistent behavior across different platforms required testing and adjustments. Cross-device testing.
 
-**Key Contributions:**
+3. **Legacy Code Refactoring:** Refactoring older code while preserving existing functionality posed significant challenges. carried out incremental refactoring with testing at each stage.
 
-- **Bug Fixes:** Addressed several critical and non-critical bugs reported by the community, improving the stability of the Sugarizer platform.
-- **Code Refactoring:** Improved code readability and maintainability by refactoring legacy code, updating documentation, and implementing best practices.
-- **Community Engagement:** Actively participated in discussions, code reviews, and provided assistance to other contributors, fostering a collaborative environment within the Sugarizer project.
-- **PR:** [Link to Additional Contributions PR](#)
+## Acknowledgments 🙏
 
-**Screenshots/GIFs:**
-
-- Bug Fix Before and After
-- Refactored Code Sample
-
-## Timeline
-
-| Week  | Task                                      | Status    |
-|-------|-------------------------------------------|-----------|
-| 1-2   | Migration of Neighborhood View to Vue.js  | Completed |
-| 3-4   | Journal View Enhancements                 | Completed |
-| 5-6   | Cross-Platform Testing and Optimization   | --- |
-| 7-8   | Additional Bug Fixes and Code Refactoring | Completed |
-| 9-10  | Final Testing and Documentation           | Completed |
-
-## Challenges and Solutions
-
-Throughout the project, I encountered several challenges:
-
-- **Performance Optimization:** One of the key challenges was optimizing the application for mobile devices, which required careful management of resources and efficient coding practices.
-
-  **Solution:** Implemented lazy loading, optimized data fetching, and used Vue's reactivity system to minimize unnecessary re-renders.
-
-- **Cross-Platform Consistency:** Ensuring that the application behaved consistently across different platforms and devices was another significant challenge.
-
-  **Solution:** Conducted extensive cross-browser and cross-device testing, using tools like BrowserStack to identify and fix issues.
-
-- **Legacy Code Refactoring:** Refactoring old code to fit modern Vue.js practices while maintaining existing functionality was complex.
-
-  **Solution:** Incremental refactoring with thorough testing at each stage ensured that new code was reliable and maintainable.
-
-## Conclusion
-
-Participating in GSoC 2024 has been an enriching experience. I not only improved my technical skills but also learned the importance of collaboration, communication, and open-source contributions. The project has had a tangible impact on the Sugarizer platform, and I am eager to continue contributing to Sugar Labs and other open-source communities in the future.
+Huge shoutout to the incredible SugarLabs community and Sugarizer project! Massive thanks 🙌 to my mentor, Lionel Laské 🌟, for being a guiding light. Grateful to Google Summer of Code (GSoC) 🎓 for providing this incredible opportunity. Excited to keep contributing and learning 🚀.
