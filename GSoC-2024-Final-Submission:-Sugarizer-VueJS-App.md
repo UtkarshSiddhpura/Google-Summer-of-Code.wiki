@@ -84,11 +84,11 @@ During the Google Summer of Code (GSoC) 2024, I focused on completing the full m
 
 ## Challenges Faced During Project
 
-1. **Performance Optimization:** Balancing performance across devices with varying resources was a challenge. Implemented lazy loading and optimized functions to minimize unnecessary processing.
+1. Balancing performance across devices with varying resources was a challenge. Implemented lazy loading and optimized functions to minimize unnecessary processing.
 
-2. **Cross-Platform Consistency:** Ensuring consistent behavior across different platforms required testing and adjustments. Cross-device testing.
+2. **Cross-Platform:** Having Consistent behavior across different platforms required testing and adjustments.
 
-3. **Legacy Code Refactoring:** Refactoring older code while preserving existing functionality posed significant challenges. carried out incremental refactoring with testing at each stage.
+3. **Legacy Code Refactoring:** Refactoring older code while preserving existing functionality posed significant challenges.
 
 ## Acknowledgments 🙏
 
